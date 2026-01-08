@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TurnosFácil | Reservar turno</title>
+  <meta name="description" content="Panel para reservar turnos con accesibilidad WCAG 2.2." />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="./index.html" aria-label="Ir al inicio de TurnosFácil">
+        <span aria-hidden="true">🩺</span> TurnosFácil
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="./index.html">Inicio</a></li>
+        <li><a href="./login.html">Iniciar sesión</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="container" role="main">
+    <section class="card" aria-labelledby="titulo-turnos">
+      <h1 id="titulo-turnos">Reservar turno</h1>
+      <p class="lead">Selecciona una especialidad, fecha y hora. Luego confirma tu turno.</p>
+
+      <!-- Mensajes globales accesibles -->
+      <div id="turnoMsg" class="form-msg" role="status" aria-live="polite"></div>
+
+      <form id="turnoForm" novalidate>
+        <div class="field">
+          <label for="especialidad">Especialidad</label>
+          <select id="especialidad" name="especialidad" aria-describedby="espError" required>
+            <option value="">— Selecciona una opción —</option>
+            <option>Medicina General</option>
+            <option>Odontología</option>
+            <option>Pediatría</option>
+            <option>Psicología</option>
+          </select>
+          <div id="espError" class="error" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <label for="fecha">Fecha</label>
+         <input id="fecha" name="fecha" type="date" aria-describedby="fechaError" required />
+          <div id="fechaError" class="error" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <label for="hora">Hora</label>
+          <select id="hora" name="hora" aria-describedby="horaError" required>
+            <option value="">— Selecciona una hora —</option>
+            <option>08:00</option>
+            <option>09:00</option>
+            <option>10:00</option>
+            <option>11:00</option>
+            <option>14:00</option>
+            <option>15:00</option>
+            <option>16:00</option>
+          </select>
+          <div id="horaError" class="error" aria-live="polite"></div>
+        </div>
+        
+
+        <div class="field">
+          <button class="btn btn-primary" type="submit">
+            Confirmar turno
+          </button>
+          <a class="btn btn-secondary" href="./index.html">Cancelar</a>
+        </div>
+      </form>
+
+      <!-- Confirmación (también accesible) -->
+      <section class="confirm card" id="confirmBox" hidden aria-live="polite">
+        <h2>Turno confirmado ✅</h2>
+        <p id="confirmText"></p>
+        <a class="btn btn-primary" href="./index.html">Volver al inicio</a>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p><small>Prototipo académico IHC – WCAG 2.2 | TurnosFácil</small></p>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

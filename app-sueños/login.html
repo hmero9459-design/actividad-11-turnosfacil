@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TurnosFácil | Iniciar sesión</title>
+  <meta name="description" content="Acceso a TurnosFácil con validación accesible." />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="./index.html" aria-label="Ir al inicio de TurnosFácil">
+        <span aria-hidden="true">🩺</span> TurnosFácil
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="./index.html">Inicio</a></li>
+        <li><a class="btn btn-primary" href="./dashboard.html">Reservar turno</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="container" role="main">
+    <section class="card" aria-labelledby="titulo-login">
+      <h1 id="titulo-login">Iniciar sesión</h1>
+      <p class="lead">Ingresa tus datos. Si hay errores, te lo diremos de forma clara.</p>
+
+      <!-- Zona de mensajes accesible (lector de pantalla) -->
+      <div id="formMsg" class="form-msg" role="status" aria-live="polite"></div>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="correo">Correo institucional o personal</label>
+          <input
+            id="correo"
+            name="correo"
+            type="email"
+            autocomplete="email"
+            inputmode="email"
+            placeholder="ejemplo@correo.com"
+            aria-describedby="correoHelp correoError"
+            required
+          />
+          <small id="correoHelp" class="help">Ejemplo: usuario@utm.edu.ec</small>
+          <div id="correoError" class="error" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <label for="clave">Contraseña</label>
+          <input
+            id="clave"
+            name="clave"
+            type="password"
+            autocomplete="current-password"
+            placeholder="••••••••"
+            aria-describedby="claveHelp claveError"
+            required
+            minlength="6"
+          />
+          <small id="claveHelp" class="help">Mínimo 6 caracteres.</small>
+          <div id="claveError" class="error" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <button class="btn btn-primary" type="submit">
+            Ingresar
+          </button>
+
+          <a class="btn btn-secondary" href="./dashboard.html">
+            Continuar como invitado
+          </a>
+        </div>
+
+        <p class="muted">
+          <a href="./index.html">Volver al inicio</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p><small>Prototipo académico IHC – WCAG 2.2 | TurnosFácil</small></p>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

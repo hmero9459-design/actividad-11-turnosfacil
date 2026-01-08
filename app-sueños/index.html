@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TurnosFácil | Inicio</title>
+  <meta name="description" content="Prototipo accesible para reserva de turnos médicos." />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <!-- Enlace para saltar al contenido (WCAG: navegación por teclado) -->
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="./index.html" aria-label="Ir al inicio de TurnosFácil">
+        <span aria-hidden="true">🩺</span> TurnosFácil
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="./login.html">Iniciar sesión</a></li>
+        <li><a class="btn btn-primary" href="./dashboard.html">Reservar turno</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="container" role="main">
+    <section class="hero" aria-labelledby="titulo-principal">
+      <h1 id="titulo-principal">Reserva tu turno en minutos</h1>
+      <p class="lead">
+        TurnosFácil es un prototipo accesible que permite agendar turnos médicos
+        con navegación por teclado, buen contraste y mensajes claros.
+      </p>
+
+      <div class="actions" role="group" aria-label="Acciones principales">
+        <a class="btn btn-primary" href="./dashboard.html">Reservar turno ahora</a>
+        <a class="btn btn-secondary" href="./login.html">Iniciar sesión</a>
+      </div>
+    </section>
+
+    <section class="features" aria-labelledby="titulo-beneficios">
+      <h2 id="titulo-beneficios">Accesibilidad y facilidad de uso</h2>
+
+      <ul class="feature-list">
+        <li>
+          <h3>Navegación por teclado</h3>
+          <p>Todos los elementos interactivos se pueden usar con Tab y Enter.</p>
+        </li>
+        <li>
+          <h3>Contraste y modo oscuro</h3>
+          <p>Incluye modo claro/oscuro para mejorar la lectura.</p>
+        </li>
+        <li>
+          <h3>Mensajes claros</h3>
+          <p>Validaciones de formulario con retroalimentación comprensible.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cta" aria-labelledby="titulo-cta">
+      <h2 id="titulo-cta">¿Listo para agendar?</h2>
+      <p>Selecciona especialidad, fecha y hora. Confirma y listo.</p>
+      <a class="btn btn-primary" href="./dashboard.html">Empezar</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>
+      <small>Prototipo académico IHC – WCAG 2.2 | TurnosFácil</small>
+    </p>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
